@@ -493,8 +493,7 @@
           <div><span>算法编号</span><b class="mono">${esc(r.algo)}</b></div>
           <div><span>脚本编号</span><b class="mono">${esc(r.script)}</b></div>
           <div><span>失败环节</span><b>${esc(r.stage)}</b></div>
-          <div><span>处理结果</span><b>${esc(r.result)}</b></div>
-          <div><span>来源 IP</span><b class="mono">${r.ip}</b></div>
+                    <div><span>来源 IP</span><b class="mono">${r.ip}</b></div>
           <div><span>入库时间</span><b>${r.time.slice(0, 10)} ${r.time.slice(11, 16)}:03</b></div>
         </div>`;
   }
@@ -821,8 +820,7 @@
               <div><span>错误码</span><b class="mono">${esc(r.code)}</b></div>
               <div><span>分类</span><b>${esc(m.cat)}</b></div>
               <div><span>释义</span><b>${esc(m.mean)}</b></div>
-              <div><span>处理结果</span><b>${esc(r.result)}</b></div>
-            </div>
+                          </div>
             ${adviceAlert(m.cat)}
             <p class="muted" style="font-size:12px;margin-top:10px">${SAFE_NOTE}</p>
           </div>
